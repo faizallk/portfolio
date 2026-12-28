@@ -62,7 +62,7 @@ const Introsec: FC = (): JSX.Element => {
         transition={Transition(1.35)}
         className="max-w-[640px] px-4 pt-1 text-center text-[13px] leading-relaxed text-neutral-600 lg:text-[16px] dark:text-neutral-300"
       >
-        Open to Full Stack / Node.js roles in India and the Gulf. Notice period: immediate to 10 days.
+        Available for opportunities — Remote | Hybrid | On-site, in India and the Gulf. Notice period: immediate to 10 days.
       </motion.div>
 
       <motion.div
