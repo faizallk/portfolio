@@ -31,7 +31,7 @@ const Projects = () => {
             Bricolage
           )}
         >
-          Proof of work
+          Featured Projects
         </p>
         <div className="flex w-full justify-center">
           <div className="mx-auto mb-8 grid justify-center gap-4 lg:grid-cols-2">
