@@ -9,7 +9,7 @@ const Github = () => {
         Github Activities
       </p>
       <Image
-        src="https://ghchart.rshah.org/158a17/satishydv"
+        src="https://ghchart.rshah.org/158a17/faizallk"
         alt="Github Chart"
         width={760}
         height={500}
