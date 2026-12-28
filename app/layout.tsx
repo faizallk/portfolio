@@ -9,11 +9,11 @@ import '@radix-ui/themes/styles.css';
 
 export const metadata: Metadata = {
   // metadataBase: new URL('https://satishydv.tech'),
-  title: 'Faijal Khan | Fullstack Engineer',
+  title: 'Faijal Khan | Full Stack Developer',
   icons: {
     // icon: '/company/favicon.ico',
   },
-  description: 'A Fullstack Engineer who enjoys writing Typescript and Go',
+  description: 'Full Stack Developer building products with React, Next.js, TypeScript and Node.js. Remote-first, open to roles in India and the Gulf.',
   keywords: [
     'Faijal Khan',
     'Faijal Tech',
@@ -55,8 +55,8 @@ export const metadata: Metadata = {
 
   twitter: {
     card: 'summary_large_image',
-    site: '@faizallk',
-    creator: '@faizalk',
+    site: '@faijallk',
+    creator: '@faijallk',
     title: 'Faijal Khan',
     description: 'Portfolio of Faijal Khan',
     images: {
