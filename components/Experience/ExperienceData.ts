@@ -8,9 +8,9 @@ const experience: ExpTypes[] = [
     role: 'Full Stack Developer',
     link: 'https://faizallk.live',
     desc: [
-      'Shipped production platforms across fintech, hospitality, e-commerce and EdTech using React, Next.js, TypeScript and Node.js.',
-      'Built 15+ REST APIs with JWT authentication and role-based access control for multi-tenant systems.',
-      'Integrated payment gateways, GST invoicing and PDF/Excel reporting for real business workflows.',
+      'Build and ship production platforms across hospitality, billing, EdTech and e-commerce with Node.js, React, Next.js and TypeScript.',
+      'Built backend APIs for bookings, payments, users, subscriptions and reports, with secure login and role-based access.',
+      'Integrated Razorpay payments, GST invoicing, subscriptions and PDF/Excel reporting into real business workflows.',
       'Improved page performance and search visibility with Next.js SSR/SSG and metadata.',
     ],
   },
