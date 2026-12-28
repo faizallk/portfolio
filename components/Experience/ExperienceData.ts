@@ -11,7 +11,7 @@ const experience: ExpTypes[] = [
       'Shipped production platforms across fintech, hospitality, e-commerce and EdTech using React, Next.js, TypeScript and Node.js.',
       'Built 15+ REST APIs with JWT authentication and role-based access control for multi-tenant systems.',
       'Integrated payment gateways, GST invoicing and PDF/Excel reporting for real business workflows.',
-      'Improved SEO by 40% with server-side rendering and static generation in Next.js.',
+      'Improved page performance and search visibility with Next.js SSR/SSG and metadata.',
     ],
   },
 ];
