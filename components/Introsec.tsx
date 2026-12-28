@@ -46,7 +46,7 @@ const Introsec: FC = (): JSX.Element => {
         transition={Transition(1.15)}
         className="max-w-[640px] px-4 pt-1 text-center text-[13px] leading-relaxed text-neutral-600 lg:text-[16px] dark:text-neutral-300"
       >
-        Full Stack Developer building products with React, Next.js, TypeScript and Node.js.
+        Node.js-focused Full Stack Developer — I build fast, reliable web products with Node.js, React, Next.js and TypeScript.
       </motion.div>
 
       <motion.div
@@ -54,7 +54,7 @@ const Introsec: FC = (): JSX.Element => {
         transition={Transition(1.25)}
         className="max-w-[640px] px-4 pt-1 text-center text-[13px] leading-relaxed text-neutral-600 lg:text-[16px] dark:text-neutral-300"
       >
-        1+ year at Alibros Infotech — multi-tenant SaaS, RBAC, REST APIs and payment integrations.
+        At Alibros Infotech, I have shipped production platforms for hotels, billing, education and e-commerce — REST APIs, role-based access, payments and dashboards businesses use every day.
       </motion.div>
 
       <motion.div
@@ -62,7 +62,7 @@ const Introsec: FC = (): JSX.Element => {
         transition={Transition(1.35)}
         className="max-w-[640px] px-4 pt-1 text-center text-[13px] leading-relaxed text-neutral-600 lg:text-[16px] dark:text-neutral-300"
       >
-        Remote-first, open to hybrid and on-site roles in India and the Gulf. Notice period: immediate to 10 days.
+        Open to Full Stack / Node.js roles in India and the Gulf. Notice period: immediate to 10 days.
       </motion.div>
 
       <motion.div

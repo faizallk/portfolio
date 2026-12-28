@@ -7,11 +7,11 @@ const skills: Array<{ name: string; color: string }> = [
   { name: 'Node.js', color: '#DCFCE7' },    // Pastel Green
   { name: 'Tailwind', color: '#E0E7FF' },   // Pastel Indigo
   { name: 'PostgreSQL', color: '#FFEDD5' }, // Pastel Orange
-  { name: 'Supabase', color: '#ECFDF5' },  // Pastel Emerald
-  { name: 'Neon DB', color: '#FFF7ED' },   // Pastel Amber
+  { name: 'Razorpay', color: '#ECFDF5' },
+  { name: 'REST APIs', color: '#FFF7ED' },
   { name: 'Zustand', color: '#FDF2F8' },   // Pastel Rose
   { name: 'Zod', color: '#F5F3FF' },       // Pastel Violet
-  { name: 'Socket.IO', color: '#EFF6FF' }, // Pastel Sky
+  { name: 'TipTap', color: '#EFF6FF' },
   { name: 'Git', color: '#F8FAFC' },       // Pastel Gray
   { name: 'JWT', color: '#FAFAF9' },       // Pastel Stone
   { name: 'Laravel', color: '#FFF1F2' },

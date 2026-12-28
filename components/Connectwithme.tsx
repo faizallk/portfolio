@@ -73,7 +73,7 @@ const Connectwithme: React.FC = (): JSX.Element => {
   return (
     <div className="mx-auto flex h-[380px] flex-col items-start p-4 lg:h-[460px] lg:w-[750px]">
       <div className="mx-auto mb-2 text-[20px] font-semibold lg:mb-5 lg:text-[30px]">
-        Connect with me
+        Let&apos;s Build Something
       </div>
 
       <div className="p-[2px] text-[14px] font-stretch-ultra-condensed lg:pb-[8px] lg:text-[16px]">
@@ -91,7 +91,7 @@ const Connectwithme: React.FC = (): JSX.Element => {
       <textarea
         onInput={handleInput}
         ref={textareaRef}
-        placeholder="Hey, I have this cool idea, could you help me build it ?"
+        placeholder="Tell me about your role, project or idea..."
         required={true}
         onChange={(e) => setMessage(e.currentTarget.value)}
         value={message}
