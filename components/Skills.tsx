@@ -1,22 +1,23 @@
 const skills: Array<{ name: string; color: string }> = [
   { name: 'TypeScript', color: '#E0F2FE' }, // Pastel Blue
-  { name: 'Javascript', color: '#FEF9C3' }, // Pastel Yellow
-  { name: 'Next Js', color: '#F3E8FF' },    // Pastel Purple
+  { name: 'JavaScript', color: '#FEF9C3' }, // Pastel Yellow
+  { name: 'Next.js', color: '#F3E8FF' },    // Pastel Purple
   { name: 'React', color: '#E0FFFA' },      // Pastel Teal
   { name: 'Express', color: '#FCE7F3' },    // Pastel Pink
-  { name: 'Node Js', color: '#DCFCE7' },    // Pastel Green
+  { name: 'Node.js', color: '#DCFCE7' },    // Pastel Green
   { name: 'Tailwind', color: '#E0E7FF' },   // Pastel Indigo
   { name: 'PostgreSQL', color: '#FFEDD5' }, // Pastel Orange
-  { name: 'Prisma', color: '#F1F5F9' },    // Pastel Slate
   { name: 'Supabase', color: '#ECFDF5' },  // Pastel Emerald
   { name: 'Neon DB', color: '#FFF7ED' },   // Pastel Amber
   { name: 'Zustand', color: '#FDF2F8' },   // Pastel Rose
   { name: 'Zod', color: '#F5F3FF' },       // Pastel Violet
   { name: 'Socket.IO', color: '#EFF6FF' }, // Pastel Sky
   { name: 'Git', color: '#F8FAFC' },       // Pastel Gray
-  { name: 'AWS', color: '#FFF1F2' },       // Pastel Rose Red
   { name: 'JWT', color: '#FAFAF9' },       // Pastel Stone
-  { name: 'Docker', color: '#F0FDFA' },    // Pastel Cyan
+  { name: 'Laravel', color: '#FFF1F2' },
+  { name: 'MySQL', color: '#EFF6FF' },
+  { name: 'MongoDB', color: '#ECFDF5' },
+  { name: 'Redux Toolkit', color: '#F3E8FF' },
   { name: 'Vercel', color: '#F5F5F4' },    // Pastel Warm Gray
 ];
 

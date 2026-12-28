@@ -40,13 +40,13 @@ const Navbar: React.FC = (): JSX.Element => {
 
   const socialItems = [
     {
-      href: '',
+      href: '/faijal-khan-resume.pdf',
       label: 'Resume',
       icon: FileText,
     },
     { href: 'https://github.com/faizallk', label: 'Github', icon: Github },
     {
-      href: 'https://www.linkedin.com/in/faijalkhann/',
+      href: 'https://www.linkedin.com/in/faijal-khan-dev/',
       label: 'Linkedin',
       icon: Linkedin,
     },

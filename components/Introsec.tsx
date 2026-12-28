@@ -44,28 +44,25 @@ const Introsec: FC = (): JSX.Element => {
       <motion.div
         {...Animation}
         transition={Transition(1.15)}
-        className="px-4 pt-1 text-center text-[13px] lg:text-[16px]"
+        className="max-w-[640px] px-4 pt-1 text-center text-[13px] leading-relaxed text-neutral-600 lg:text-[16px] dark:text-neutral-300"
       >
-        Hey folks I am Satish, a Software Developer hooked on crafting products using Typescript
-        and Node.js.
+        Full Stack Developer building products with React, Next.js, TypeScript and Node.js.
       </motion.div>
 
       <motion.div
         {...Animation}
         transition={Transition(1.25)}
-        className="px-4 pt-1 text-center text-[13px] lg:text-[16px]"
+        className="max-w-[640px] px-4 pt-1 text-center text-[13px] leading-relaxed text-neutral-600 lg:text-[16px] dark:text-neutral-300"
       >
-        I have expertise in wide range of tech but always want to be known as a student of Computer
-        science.
+        1+ year at Alibros Infotech — multi-tenant SaaS, RBAC, REST APIs and payment integrations.
       </motion.div>
 
       <motion.div
         {...Animation}
         transition={Transition(1.35)}
-        className="px-4 pt-1 text-center text-[13px] lg:text-[16px]"
+        className="max-w-[640px] px-4 pt-1 text-center text-[13px] leading-relaxed text-neutral-600 lg:text-[16px] dark:text-neutral-300"
       >
-        Want&apos;s to connect, share thoughts or just say hello? please don&apos;t hesitate. feel
-        free to connect!
+        Remote-first, open to hybrid and on-site roles in India and the Gulf. Notice period: immediate to 10 days.
       </motion.div>
 
       <motion.div
@@ -73,7 +70,7 @@ const Introsec: FC = (): JSX.Element => {
         transition={Transition(1.45)}
         className="mt-[30px] flex space-x-4 lg:mt-[40px] lg:space-x-6"
       >
-        <Button prop="Book a Meet" />
+        <Button prop="View Resume" onClick={() => window.open('/faijal-khan-resume.pdf', '_blank')} />
         <Button prop="Get in Touch" onClick={scrollDown} />
       </motion.div>
     </div>
