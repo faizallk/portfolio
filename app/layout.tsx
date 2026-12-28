@@ -8,12 +8,13 @@ import VisitorTracker from '@/components/VisitorTracker';
 import '@radix-ui/themes/styles.css';
 
 export const metadata: Metadata = {
-  // metadataBase: new URL('https://satishydv.tech'),
-  title: 'Faijal Khan | Full Stack Developer',
+  metadataBase: new URL('https://faizallk.live'),
+  alternates: { canonical: '/' },
+  title: 'Faijal Khan | Node.js Full Stack Developer',
   icons: {
     // icon: '/company/favicon.ico',
   },
-  description: 'Full Stack Developer building products with React, Next.js, TypeScript and Node.js. Remote-first, open to roles in India and the Gulf.',
+  description: 'Node.js-focused Full Stack Developer building production web platforms with React, Next.js and TypeScript. Available for opportunities — Remote, Hybrid and On-site in India and the Gulf.',
   keywords: [
     'Faijal Khan',
     'Faijal Tech',
@@ -39,13 +40,13 @@ export const metadata: Metadata = {
   publisher: 'Faijal Khan',
 
   openGraph: {
-    title: 'Faijal Khan Portfolio',
-    description: 'Portfolio of Faijal Khan, a Fullstack Engineer',
-    // url: 'https://satishydv.tech/',
+    title: 'Faijal Khan | Node.js Full Stack Developer',
+    description: 'Production platforms for hotels, billing, education and e-commerce — Node.js, React, Next.js, TypeScript.',
+    url: 'https://faizallk.live/',
     siteName: 'Faijal Khan',
     images: [
       {
-        url: '/og-image.png',
+        url: '/fk.jpg',
         width: 1200,
         height: 630,
       },
@@ -58,17 +59,15 @@ export const metadata: Metadata = {
     site: '@faijallk',
     creator: '@faijallk',
     title: 'Faijal Khan',
-    description: 'Portfolio of Faijal Khan',
+    description: 'Node.js Full Stack Developer — React, Next.js, TypeScript. Available for opportunities.',
     images: {
-      url: '/og-image.png',
+      url: '/fk.jpg',
       type: 'image/png',
     },
   },
 
   appLinks: {
-    web: {
-      // url: new URL('https://satishydv.tech/'),
-    },
+    web: { url: 'https://faizallk.live/' },
   },
 
   category: 'Portfolio Website',
@@ -94,6 +93,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             `,
           }}
         />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@type': 'Person', name: 'Faijal Khan', jobTitle: 'Full Stack Developer', url: 'https://faizallk.live', sameAs: ['https://github.com/faizallk', 'https://www.linkedin.com/in/faijal-khan-dev/', 'https://x.com/faijallk'], knowsAbout: ['Node.js','React','Next.js','TypeScript','PostgreSQL','MySQL','MongoDB','Laravel'] }) }} />
       </head>
       <body className="bg-neutral-50 dark:bg-neutral-950">
         <DarkmodeProvider>
